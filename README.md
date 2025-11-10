@@ -1,5 +1,5 @@
 ---
-title: Mini Bold Ai
+title: Qwen-Image-Edit-2509-Photo-to-Anime
 emoji: 🌖
 colorFrom: blue
 colorTo: red
